@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(npm run serve:*)",
+      "Bash(timeout /t 3)",
+      "Bash(tree:*)",
+      "Bash(git config:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nInitial commit: Modern OpenFIT.care marketing website\n\n- Static HTML/Tailwind CSS architecture\n- Brand colors from OpenFIT app (teal, navy, blue, magenta, purple, orange)\n- Modern, Eleos-inspired design with asymmetric layouts\n- Responsive navigation with dark navy theme\n- Hero section with gradient backgrounds\n- Features section with colorful gradient icons\n- Sectors served with color-coded categories\n- About section with stats\n- Contact section with glassmorphism\n- All sections optimized for healthcare professional audience\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
