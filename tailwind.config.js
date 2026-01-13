@@ -37,6 +37,7 @@ export default {
           magenta: '#E91E8C',
           purple: '#9C27B0',
           orange: '#FF9800',
+          butter: '#FFD966',
         },
         bg: "rgb(var(--c-bg) / <alpha-value>)",
         surface: "rgb(var(--c-surface) / <alpha-value>)",
